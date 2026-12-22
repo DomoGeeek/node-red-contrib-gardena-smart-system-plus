@@ -5,12 +5,12 @@
 	"license": "GPL-3.0",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/ltoinel/node-red-contrib-gardena-smart-system-plus.git"
+		"url": "git+https://github.com/DomoGeeek/node-red-contrib-gardena-smart-system-plus.git"
 	},
 	"bugs": {
-		"url": "https://github.com/ltoinel/node-red-contrib-gardena-smart-system-plus/issues"
+		"url": "https://github.com/DomoGeeek/node-red-contrib-gardena-smart-system-plus/issues"
 	},
-	"homepage": "https://github.com/ltoinel/node-red-contrib-gardena-smart-system-plus#readme",
+	"homepage": "https://github.com/DomoGeeek/node-red-contrib-gardena-smart-system-plus#readme",
 	"main": "nodes.js",
 	"files": [
 		"nodes.js",
